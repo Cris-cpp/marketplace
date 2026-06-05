@@ -1,11 +1,19 @@
-[
-  {
-    "name": "terraform-drift-analyzer",
-    "description": "Detects infrastructure drift between Terraform *.tf declarations and live AWS resources. Produces report.md with Mermaid diagram and drift findings.",
-    "version": "1.0.0",
-    "author": "Sarthak Joshi",
-    "license": "MIT",
-    "keywords": ["terraform", "aws", "drift", "infrastructure", "devops"],
-    "skill_url": "https://raw.githubusercontent.com/Cris-cpp/awsteraskill/main/skills/terraform-drift-analyzer/SKILL.md"
-  }
-]
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sarthak-marketplace",
+  "description": "A curated collection of Claude Code plugins by Sarthak Joshi",
+  "owner": {
+    "name": "Sarthak Joshi"
+  },
+  "plugins": [
+    {
+      "name": "terraform-drift-analyzer",
+      "description": "Detects infrastructure drift between Terraform *.tf declarations and live AWS resources. Produces report.md with Mermaid diagram and drift findings.",
+      "version": "1.0.0",
+      "source": {
+        "source": "github",
+        "repo": "Cris-cpp/awsteraskill"
+      }
+    }
+  ]
+}
